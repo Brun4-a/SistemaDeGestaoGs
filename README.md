@@ -21,3 +21,6 @@ O sistema tem como objetivo informatizar e centralizar o controle de ordens de s
 * **Listagem de Ordens de Serviço:** Painel principal que consulta e exibe em tempo real os serviços cadastrados, integrando dados de categorias e origens via banco relacional.
 * **Cadastro de Novos Serviços:** Formulário modal para abertura de novas ordens com seleção dinâmica de categoria, origem e registro automático de baixa de materiais nas observações.
 * **Persistência de Dados:** Integração completa com banco de dados MySQL através do padrão arquitetural DAO (Data Access Object) e arquivo externo de propriedades (`config.properties`).
+
+---
+*Repositório atualizado com sucesso durante a etapa de versionamento.*
